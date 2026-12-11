@@ -19,6 +19,9 @@ Per deb: [`rpms/MAPPING.md`](rpms/MAPPING.md) (deb -> rpm name(s) -> source -> n
 - `rpms/azl3/<set>/` and `rpms/f39/<set>/` (one folder per source, read `rpms/NOTE.md`) - the RPMs of a set (requested packages + full dependency closure, minus
   what every Azure Linux 3.0 system already has) + `MANIFEST.txt` (name, version-release, arch, size).
   Sets: `office`, `texlive`, `runtime`, `fonts`, `graphviz`, `icarus`.
+  **The ChatGPT-sandbox (Debian 13) equivalent sets `chatgpt-*` moved to
+  [public-toolbox-6](https://github.com/silicon-valley-mafia/public-toolbox-6)** on 2026-12-12 (5 GB repo cap; history of
+  this repo restarted the same day to drop the old copies).
 - `rpms/SMOKE-azl3.md` - result of the smoke test (unpacked by a normal user inside Azure Linux 3.0).
 - `tools/unpack_rpms.py` - rootless unpacker (pure Python RPM + cpio reader; gzip/bzip2/xz/zstd).
 - `tools/tex_env.sh` - builds the TeX file database, font maps and formats in the prefix.
