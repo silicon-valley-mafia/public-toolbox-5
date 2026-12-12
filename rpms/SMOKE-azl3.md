@@ -1,4 +1,4 @@
-# Smoke test (2026-12-11, Microsoft Azure Linux 3.0, glibc 2.38)
+# Smoke test (2026-12-12, Microsoft Azure Linux 3.0, glibc 2.38)
 
 Unpacked with `tools/unpack_rpms.py` as a normal user (no root, no rpm/tdnf): Fedora 39 sets into one prefix,
 Azure Linux 3.0 sets into another (`PATH=azl3/bin:f39/bin`), then each check run once.
@@ -29,7 +29,7 @@ Azure Linux 3.0 sets into another (`PATH=azl3/bin:f39/bin`), then each check run
 | ffmpeg encode mp4 | PASS | t.mp4 6702 bytes |
 | gst-inspect | PASS | gst-inspect-1.0 version 1.20.0 |
 | gcc | PASS | gcc (GCC) 13.2.0 |
-| libc.so / libc_nonshared.a found (diagnostic) | PASS | lrwxrwxrwx 1 tester tester 7 Dec 11 22:35 /tmp/tbx/azl3/lib64 -> usr/lib lrwxrwxrwx 1 tester tester 3 Dec 11 22:35 /tmp/tbx/azl3/usr/lib64 -> lib /tmp/tbx/azl3/usr/lib/libc.so /tmp |
+| libc.so / libc_nonshared.a found (diagnostic) | PASS | lrwxrwxrwx 1 tester tester 7 Dec 12 00:04 /tmp/tbx/azl3/lib64 -> usr/lib lrwxrwxrwx 1 tester tester 3 Dec 12 00:04 /tmp/tbx/azl3/usr/lib64 -> lib /tmp/tbx/azl3/usr/lib/libc.so /tmp |
 | ld scripts point into the prefix | PASS | /tmp/tbx/azl3/usr/lib64/libc.so |
 | gcc compile + run (wrapper adds prefix paths) | PASS | gcc ok |
 | g++ compile + run | PASS | g++ ok |
